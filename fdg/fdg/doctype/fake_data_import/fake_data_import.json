@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "FDI-.#####",
  "creation": "2026-01-22 15:18:37.573418",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -12,7 +13,8 @@
   "include_child_tables",
   "run_in_background",
   "section_break_vlav",
-  "log"
+  "log",
+  "amended_from"
  ],
  "fields": [
   {
@@ -32,6 +34,7 @@
    "reqd": 1
   },
   {
+   "allow_on_submit": 1,
    "default": "Draft",
    "fieldname": "status",
    "fieldtype": "Select",
@@ -65,15 +68,27 @@
    "fieldname": "log",
    "fieldtype": "Long Text",
    "label": "Log"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Fake Data Import",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
+ "is_submittable": 1,
  "links": [],
- "modified": "2026-01-22 15:23:27.848823",
+ "modified": "2026-01-22 16:11:33.775378",
  "modified_by": "Administrator",
  "module": "FDG",
  "name": "Fake Data Import",
+ "naming_rule": "Expression (old style)",
  "owner": "Administrator",
  "permissions": [
   {
